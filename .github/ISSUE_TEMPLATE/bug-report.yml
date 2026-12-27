@@ -1,0 +1,27 @@
+name: Erro de documentação ou link quebrado
+description: Corrigir link, data de verificação, operador ou texto
+title: "[fix] "
+labels: ["documentation"]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: Arquivo e seção
+      placeholder: sources/global-registries.md — seção Como usar
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: O que está errado
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidência (saída de curl, data, print do erro)
+      render: text
+  - type: textarea
+    id: fix
+    attributes:
+      label: Correção sugerida

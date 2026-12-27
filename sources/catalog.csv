@@ -1,0 +1,74 @@
+name,category,country,source_type,access,cost,search_method,last_verified,url,file
+Common Crawl Index,Arquivo histórico,Global,Arquivo público,Web + API,Gratuito,Consulta por identificador,2026-12-27,https://index.commoncrawl.org,sources/technical-osint.md
+Wayback Machine,Arquivo histórico,Global,Arquivo público,Web + API,Gratuito,Consulta por identificador,2026-12-27,https://web.archive.org,sources/technical-osint.md
+INPI — Busca de marcas,Brand Intelligence,Brasil,Oficial,Web,Gratuito,Busca nativa,2026-12-27,https://busca.inpi.gov.br,sources/brazilian-sources.md
+INPI — Portal,Brand Intelligence,Brasil,Oficial,Web,Gratuito,Busca nativa,2026-12-27,https://www.gov.br/inpi/pt-br,sources/brazilian-sources.md
+ASIC Connect,Corporate Registry,Austrália,Oficial,Web,Freemium,Consulta por identificador,2026-12-27,https://connectonline.asic.gov.au,sources/global-registries.md
+Casa dos Dados,Corporate Registry,Brasil,Agregador,Web,Freemium,Consulta por identificador,2026-12-27,https://casadosdados.com.br,sources/brazilian-sources.md
+CNPJ.ws,Corporate Registry,Brasil,Agregador,API,Freemium,API,2026-12-27,https://cnpj.ws,sources/brazilian-sources.md
+Companies House — API,Corporate Registry,Reino Unido,Oficial,API,Gratuito (chave),API,2026-12-27,https://developer.company-information.service.gov.uk/,sources/global-registries.md
+Companies House — Find and update company information,Corporate Registry,Reino Unido,Oficial,Web + API,Gratuito,Busca nativa,2026-12-27,https://find-and-update.company-information.service.gov.uk/,sources/global-registries.md
+Consulta CNPJ — Receita Federal,Corporate Registry,Brasil,Oficial,Web,Gratuito,Consulta por identificador,2026-12-27,https://solucoes.receita.fazenda.gov.br/servicos/cnpjreva/cnpjreva_solicitacao.asp,sources/brazilian-sources.md
+GLEIF — API,Corporate Registry,Internacional,Oficial,API,Gratuito,API,2026-12-27,https://api.gleif.org/api/v1/lei-records,sources/global-registries.md
+GLEIF — LEI Search,Corporate Registry,Internacional,Oficial,Web + API,Gratuito,Consulta por identificador,2026-12-27,https://search.gleif.org,sources/global-registries.md
+JUCESP — Junta Comercial de São Paulo,Corporate Registry,Brasil,Oficial,Web,Gratuito,Consulta por identificador,2026-12-27,https://www.jucesp.sp.gov.br,sources/brazilian-sources.md
+Mapa de Empresas — MEMP,Corporate Registry,Brasil,Oficial,Web,Gratuito,Busca nativa,2026-12-27,https://www.gov.br/empresas-e-negocios/pt-br/mapa-de-empresas,sources/brazilian-sources.md
+OpenCorporates,Corporate Registry,Internacional (145+ jurisdições),Agregador,Web + API,Freemium,Busca nativa,2026-12-27,https://opencorporates.com,sources/global-registries.md
+Pappers,Corporate Registry,França,Agregador,Web + API,Freemium,Busca nativa,2026-12-27,https://www.pappers.fr,sources/global-registries.md
+Receita Federal — CNPJ (dados abertos),Corporate Registry,Brasil,Oficial,Web + Download,Gratuito,Download em massa,2026-12-27,https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/dados-abertos/cadastros/cnpj,sources/brazilian-sources.md
+Registro Imprese,Corporate Registry,Itália,Oficial,Web,Freemium,Busca nativa,2026-12-27,https://www.registroimprese.it,sources/global-registries.md
+SEC EDGAR — Full-Text Search,Corporate Registry,Estados Unidos,Oficial,Web + API,Gratuito,Busca nativa,2026-12-27,https://www.sec.gov/edgar/search/,sources/global-registries.md
+SEC EDGAR — Full-Text Search API (EFTS),Corporate Registry,Estados Unidos,Oficial,API,Gratuito,API,2026-12-27,https://efts.sec.gov/LATEST/search-index?q=,sources/global-registries.md
+Unternehmensregister,Corporate Registry,Alemanha,Oficial (portal),Web,Freemium,Busca nativa,2026-12-27,https://www.unternehmensregister.de,sources/global-registries.md
+B3 — fatos relevantes e RI,Corporate Research,Brasil,Oficial,Web,Gratuito,Busca nativa,2026-12-27,https://www.b3.com.br,sources/brazilian-sources.md
+Crunchbase,Corporate Research,Internacional,Agregador,Web,Freemium,Busca nativa,2026-12-27,https://www.crunchbase.com,sources/global-registries.md
+CVM — Dados Abertos,Corporate Research,Brasil,Oficial,Web + Download,Gratuito,Download em massa,2026-12-27,https://dados.cvm.gov.br,sources/brazilian-sources.md
+CVM — RAD / IPE (documentos regulatórios),Corporate Research,Brasil,Oficial,Web,Gratuito,Consulta por identificador,2026-12-27,https://www.rad.cvm.gov.br/ENET/frmConsultaExternaCVM.aspx,sources/brazilian-sources.md
+SEDAR+,Corporate Research,Canadá,Oficial,Web,Gratuito,Busca nativa,2026-12-27,https://www.sedarplus.ca,sources/global-registries.md
+4Shared,Document Platform,Global,Plataforma,Web,Freemium,Dork (site:),2026-12-27,https://www.4shared.com,sources/document-platforms.md
+AnyFlip,Document Platform,Global,Plataforma,Web,Freemium,Dork (site:),2026-12-27,https://anyflip.com,sources/document-platforms.md
+Calaméo,Document Platform,Global,Plataforma,Web,Freemium,Dork (site:),2026-12-27,https://www.calameo.com,sources/document-platforms.md
+DocDroid,Document Platform,Global,Plataforma,Web,Gratuito,Dork (site:),2026-12-27,https://www.docdroid.com,sources/document-platforms.md
+PDFCoffee,Document Platform,Global,Plataforma,Web,Gratuito,Dork (site:),2026-12-27,https://pdfcoffee.com,sources/document-platforms.md
+Scribd,Document Platform,Global,Plataforma,Web,Freemium,Dork (site:),2026-12-27,https://www.scribd.com,sources/document-platforms.md
+SlideServe,Document Platform,Global,Plataforma,Web,Gratuito,Dork (site:),2026-12-27,https://www.slideserve.com,sources/document-platforms.md
+SlideShare,Document Platform,Global,Plataforma,Web,Freemium,Dork (site:),2026-12-27,https://www.slideshare.net,sources/document-platforms.md
+Speaker Deck,Document Platform,Global,Plataforma,Web,Gratuito,Dork (site:),2026-12-27,https://speakerdeck.com,sources/document-platforms.md
+Yumpu,Document Platform,Global,Plataforma,Web,Freemium,Dork (site:),2026-12-27,https://www.yumpu.com,sources/document-platforms.md
+Compras.gov.br — Dados Abertos,Procurement Intelligence,Brasil,Oficial,Web + API,Gratuito,Busca nativa,2026-12-27,https://dadosabertos.compras.gov.br,sources/brazilian-sources.md
+PNCP — Portal Nacional de Contratações Públicas,Procurement Intelligence,Brasil,Oficial,Web + API,Gratuito,Busca nativa,2026-12-27,https://pncp.gov.br,sources/brazilian-sources.md
+SAM.gov,Procurement Intelligence,Estados Unidos,Oficial,Web + API,Gratuito (conta),Busca nativa,2026-12-27,https://sam.gov,sources/global-registries.md
+TED — Tenders Electronic Daily,Procurement Intelligence,União Europeia,Oficial,Web + API,Gratuito,Busca nativa,2026-12-27,https://ted.europa.eu/en/,sources/global-registries.md
+API Portal da Transparência,Public Records,Brasil,Oficial,API,Gratuito (token),API,2026-12-27,https://api.portaldatransparencia.gov.br,sources/brazilian-sources.md
+dados.gov.br — catálogo de dados abertos,Public Records,Brasil,Oficial,Web,Gratuito,Busca nativa,2026-12-27,https://dados.gov.br,sources/brazilian-sources.md
+Portal da Transparência,Public Records,Brasil,Oficial,Web + API,Gratuito,Busca nativa,2026-12-27,https://portaldatransparencia.gov.br,sources/brazilian-sources.md
+Figshare,Research Repository,Global,Plataforma,Web + API,Freemium,Busca nativa,2026-12-27,https://figshare.com,sources/document-platforms.md
+Zenodo,Research Repository,Global,Plataforma,Web + API,Gratuito,Busca nativa,2026-12-27,https://zenodo.org,sources/document-platforms.md
+Bing,Search Engine,Global,Mecanismo de busca,Web,Gratuito,Operadores próprios,2026-12-27,https://www.bing.com,sources/search-engines.md
+Bing — Advanced search options,Search Engine,Global,Documentação oficial,Web,Gratuito,Referência,2026-12-27,https://support.microsoft.com/en-us/topic/advanced-search-options-b92e25f1-0085-4271-bdf9-14aaea720930,sources/search-engines.md
+Brave Search,Search Engine,Global,Mecanismo de busca,Web + API,Gratuito / Pago (API),Operadores próprios,2026-12-27,https://search.brave.com,sources/search-engines.md
+Brave Search — Search operators,Search Engine,Global,Documentação oficial,Web,Gratuito,Referência,2026-12-27,https://search.brave.com/help/operators,sources/search-engines.md
+DuckDuckGo,Search Engine,Global,Mecanismo de busca,Web,Gratuito,Operadores herdados do Bing,2026-12-27,https://duckduckgo.com,sources/search-engines.md
+Google Search,Search Engine,Global,Mecanismo de busca,Web,Gratuito,Operadores próprios,2026-12-27,https://www.google.com,sources/search-engines.md
+Google Search Help — Refine Google searches,Search Engine,Global,Documentação oficial,Web,Gratuito,Referência,2026-12-27,https://support.google.com/websearch/answer/2466433,sources/search-engines.md
+Yandex,Search Engine,Global,Mecanismo de busca,Web,Gratuito,Operadores próprios,2026-12-27,https://yandex.com,sources/search-engines.md
+"Yandex — Search by date, language, and file type",Search Engine,Global,Documentação oficial,Web,Gratuito,Referência,2026-12-27,https://yandex.com/support/search/en/query-language/search-operators,sources/search-engines.md
+Yandex — Search pages and sites,Search Engine,Global,Documentação oficial,Web,Gratuito,Referência,2026-12-27,https://yandex.com/support/search/en/query-language/qlanguage,sources/search-engines.md
+ANEEL — Dados Abertos,Sector Intelligence,Brasil,Oficial,Web + API,Gratuito,Download em massa,2026-12-27,https://dadosabertos.aneel.gov.br,sources/brazilian-sources.md
+ANS — Saúde Suplementar,Sector Intelligence,Brasil,Oficial,Web,Gratuito,Busca nativa,2026-12-27,https://www.gov.br/ans/pt-br,sources/brazilian-sources.md
+ANVISA,Sector Intelligence,Brasil,Oficial,Web,Gratuito,Busca nativa,2026-12-27,https://www.gov.br/anvisa/pt-br,sources/brazilian-sources.md
+Banco Central do Brasil,Sector Intelligence,Brasil,Oficial,Web,Gratuito,Busca nativa,2026-12-27,https://www.bcb.gov.br,sources/brazilian-sources.md
+Facebook,Social Platform,Global,Plataforma,Web,Gratuito,Dork (site:),2026-12-27,https://www.facebook.com,sources/social-platforms.md
+GitHub,Social Platform,Global,Plataforma,Web + API,Gratuito,Busca nativa,2026-12-27,https://github.com,sources/social-platforms.md
+Glassdoor,Social Platform,Global,Plataforma,Web,Freemium,Dork (site:),2026-12-27,https://www.glassdoor.com,sources/social-platforms.md
+Instagram,Social Platform,Global,Plataforma,Web,Gratuito,Dork (site:),2026-12-27,https://www.instagram.com,sources/social-platforms.md
+LinkedIn,Social Platform,Global,Plataforma,Web,Freemium,Dork (site:),2026-12-27,https://www.linkedin.com,sources/social-platforms.md
+Reddit,Social Platform,Global,Plataforma,Web,Gratuito,Dork (site:),2026-12-27,https://www.reddit.com,sources/social-platforms.md
+X / Twitter,Social Platform,Global,Plataforma,Web,Gratuito,Dork (site:),2026-12-27,https://x.com,sources/social-platforms.md
+YouTube,Social Platform,Global,Plataforma,Web,Gratuito,Dork (site:),2026-12-27,https://www.youtube.com,sources/social-platforms.md
+BuiltWith,Technical OSINT,Global,Comercial,Web + API,Freemium,Busca nativa,2026-12-27,https://builtwith.com,sources/technical-osint.md
+crt.sh,Technical OSINT,Global,Serviço técnico,Web + API,Gratuito,Consulta por identificador,2026-12-27,https://crt.sh,sources/technical-osint.md
+PeeringDB,Technical OSINT,Global,Plataforma comunitária,Web + API,Gratuito,Busca nativa,2026-12-27,https://www.peeringdb.com,sources/technical-osint.md
+RIPEstat (RIPE NCC),Technical OSINT,Global,Oficial (RIR),Web + API,Gratuito,API,2026-12-27,https://stat.ripe.net,sources/technical-osint.md
+Shodan,Technical OSINT,Global,Comercial,Web + API,Freemium,Busca nativa,2026-12-27,https://www.shodan.io,sources/technical-osint.md
+urlscan.io,Technical OSINT,Global,Plataforma,Web + API,Freemium,Busca nativa,2026-12-27,https://urlscan.io,sources/technical-osint.md

@@ -1,0 +1,56 @@
+name: Sugestão de consulta
+description: Propor uma nova consulta (dork) ou ajuste em consulta existente
+title: "[query] "
+labels: ["query"]
+body:
+  - type: input
+    id: query_id
+    attributes:
+      label: ID proposto
+      description: "Formato PREFIXO-NNN (ver README). Deixe em branco se preferir que a manutenção atribua."
+      placeholder: DOC-043
+  - type: dropdown
+    id: prefix
+    attributes:
+      label: Prefixo / arquivo
+      options:
+        - DOC — document-discovery.md
+        - CORP-GL — corporate-global.md
+        - CORP-BR — corporate-brazil.md
+        - PUB — public-records.md
+        - TECH — technology-footprint.md
+        - SOC — socmint.md
+        - NET — infrastructure.md
+        - EXP — exposure-review.md
+    validations:
+      required: true
+  - type: textarea
+    id: query
+    attributes:
+      label: Consulta
+      description: Use placeholders em maiúsculas (<COMPANY>, <DOMAIN>, <EMPRESA>, <CNPJ>...). Sem pipe dentro da consulta.
+      placeholder: 'site:example.com "<COMPANY>" (report OR presentation) filetype:pdf'
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Finalidade
+      description: O que a consulta encontra e em que contexto é útil.
+    validations:
+      required: true
+  - type: input
+    id: engine
+    attributes:
+      label: Motor onde foi testada
+      placeholder: Google, Bing, Brave, Yandex
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmações
+      options:
+        - label: A consulta busca informação pública de pessoa jurídica, não credenciais, segredos ou dados pessoais.
+          required: true
+        - label: Testei a consulta e o resultado está de acordo com a finalidade descrita.
+          required: true
