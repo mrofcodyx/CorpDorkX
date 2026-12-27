@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="1280" height="640" alt="CorpDorkX — banner: biblioteca de fontes, consultas e metodologia para inteligência empresarial" src="assets/banner.svg" />
+ <img width="1280" height="640" alt="image" src="https://github.com/user-attachments/assets/f36ad993-8d59-47e3-88bc-54c46edf0258" />
 </p>
 
 <h1 align="center">CorpDorkX</h1>
