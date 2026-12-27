@@ -1,8 +1,0 @@
-blank_issues_enabled: false
-contact_links:
-  - name: Como contribuir
-    url: https://github.com/mrofcodyx/CorpDorkX/blob/main/CONTRIBUTING.md
-    about: Regras de ID, formato das tabelas e validação antes do pull request
-  - name: Uso responsável e escopo
-    url: https://github.com/mrofcodyx/CorpDorkX/blob/main/docs/responsible-use.md
-    about: Leia antes de propor consultas ou usar o material
